@@ -1,0 +1,115 @@
+<html>
+    <head>
+        <title>
+            corousel bootstrap
+        </title>
+        <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+                            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+                            <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    </head>
+    <body data-spy="scroll" data-target=".navbar" data-offset="50">
+        <nav class="navbar navbar-inverse navbar-fixed-top">
+            <div class="container-fluid">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                        <span class="icon-bar">
+                        </span>
+                        <span class="icon-bar">
+                        </span>
+                        <span class="icon-bar">
+                        </span>
+                    </button>
+                    <a class="navbar-brand" href="#">
+                        webdev
+                    </a>
+                </div>
+                <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="nav navbar-nav">
+                    <li class="active">
+                        <a href="#section1">
+                            home
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#section2">
+                            about
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#secion3">
+                            contact
+                        </a>
+                    </li>
+                </ul>
+                </div>
+            </div>
+        </div>
+        </nav>
+        <div id="section1" class="container-fluid">
+            <h1>
+                welcome to corousel example
+            </h1>
+            <p>
+                a carousel is a slideshow for cycling through a series of content, built with CSS 3D transforms and a bit of JavaScript. It works with a series of images, text, or custom markup. Carousels are used to display a large number of items in a small space, allowing users to navigate through the items using previous and next controls or indicators.
+            </p>
+        </div>
+        <div id="section2" class="container-fluid">
+            <h1>
+                about corousel
+            </h1>
+            <p>
+                carousels are a popular UI component used in web development to showcase images, products, or other content in a visually appealing way. They allow users to navigate through a series of items by clicking on previous and next buttons or by using indicators. Carousels can be implemented using various libraries and frameworks, such as Bootstrap, which provides built-in carousel functionality with customizable options.
+            </p>
+        </div>
+        <div id="section3" class="container-fluid">
+            <h1>
+                contact us
+            </h1>
+            <p>
+                for more information about corousel please contact us at
+                </p>
+        </div>
+        <div class="container">
+            <h1>
+                coursael example 
+            </h1>
+            <div id="mycarousel" class="carousel slide" data-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-target="#mycarousel" data-slide-to="0" class="active">
+                    </li>
+                    <li data-target="#mycarousel" data-slide-to="1">
+                    </li>
+                    <li data-target="#mycarousel" data-slide-to="2">
+                    </li>
+                </ol>
+                <div class="carousel-inner">
+                    <div class="item active">
+                        <img src="pe.jpg" alt="penguin">
+                    </div>
+                    <div class="item">
+                        <img src="pen.jpg" alt="penguin baby">
+
+                    </div>
+                    <div class="item">
+                        <img src="peng.jpg" alt="penguin faimly">
+                    </div>
+                </div>
+                <a class="left carousel-control" href="" data-slide="prev">
+                    <span class="glyphicon glyphicon-chevron-left">
+                    </span>
+                    <span class="sr-only">
+                        previous
+                    </span>
+                </a>
+                <a class="right carousel-control" href="#mycarousel" data-slide="next">
+                    <span class="glyphicon glyphicon-chevron-right">
+                    </span>
+                    <span class="sr-only">
+                        next
+                    </span>
+            </div>
+        </div>
+    </body>
+</html>
